@@ -1,0 +1,26 @@
+Backend Software Engineer (Platform)
+Acme Robotics · Remote · Full-time
+
+About the role
+We are hiring a Backend Software Engineer to build and operate the platform that powers our autonomous fleet management product. You will own services that serve thousands of robots in production and partner closely with infra and SRE.
+
+Responsibilities
+- Design and implement Go services that ingest telemetry from 5,000+ robots and expose APIs to internal teams.
+- Operate services on Kubernetes (EKS); contribute to Terraform modules and Helm charts.
+- Build CI/CD pipelines using GitHub Actions; integrate vulnerability scanning into the deployment lifecycle.
+- Improve observability via the LGTM stack (Grafana, Loki, Tempo, Mimir).
+- Participate in on-call; lead post-incident reviews.
+
+Must-have
+- 3+ years of backend experience with Go or Python.
+- Hands-on experience with Kubernetes in production and at least one IaC tool (Terraform/Pulumi).
+- Strong understanding of cloud networking and security on AWS or GCP.
+- Familiarity with PostgreSQL and at least one streaming system (Kafka/NATS).
+
+Nice to have
+- Exposure to GitOps tooling (ArgoCD/Flux).
+- Experience with SOC 2 controls or similar compliance frameworks.
+- Background in security tooling integration in CI/CD.
+
+What we offer
+- Competitive salary, equity, 22 days PTO, premium health, learning stipend.

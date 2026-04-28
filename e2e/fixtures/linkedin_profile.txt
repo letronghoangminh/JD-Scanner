@@ -1,0 +1,63 @@
+Le Trong Hoang Minh
+DevOps Engineer
+Ho Chi Minh City, Vietnam
+
+About
+Site Reliability / DevOps Engineer with 4 years of experience designing secure, scalable cloud-native platforms on AWS and GCP. Proven impact in operating, optimizing, and securing Kubernetes workloads at scale. Strong background in GitOps, CI/CD automation, and cloud security compliance.
+
+Experience
+
+Site Reliability Engineer
+Shopee · Jul 2025 - Present · Ho Chi Minh City, Vietnam
+- Designed and implemented a SecOps platform for Vietnam product infrastructure: enforcing runtime security across Kubernetes clusters and WAF layers, blocking 300+ malicious attacks per month.
+- Designed and enforced Kubernetes network policies for both in-cluster and external traffic across 200+ services.
+- Built AIOps/ChatOps integrations with internal chat tools, reducing SRE MTTR by ~70%.
+- Operated and monitored 200+ internal and local services, ensuring high availability and incident response readiness; participated in on-call rotations.
+- Contributed to cross-team knowledge sharing sessions between Backend and SRE teams.
+Stack: GCP, Kubernetes, Terraform, GitLab CI, ArgoCD, Victoria Metrics, Grafana.
+
+System Engineer
+Spartan · Dec 2023 - Dec 2024 · Ho Chi Minh City, Vietnam
+- Led infrastructure design and operations for multiple MVP products from initial setup to production.
+- Optimized AWS infrastructure and Datadog costs, achieving 60-70% cost reduction without service degradation on MVP products.
+- Contributed directly to backend development using FastAPI and Django REST Framework.
+- Maintained daily communication with stakeholders to plan and align on project direction.
+- Achieved and maintained SOC 2 compliance for multiple MVP products.
+Stack: AWS, Kubernetes, Terraform, Jenkins, Github Actions, Datadog.
+
+DevOps Engineer
+NFQ · Jun 2022 - Nov 2023 · Da Nang City, Vietnam
+- Contributed to building an Internal Developer Portal (IDP), reducing service bootstrapping time by ~90%.
+- Researched and integrated security tools/practices into CI/CD pipelines across multiple projects, improving early vulnerability detection.
+- Took end-to-end ownership of infrastructure for client projects, covering CI/CD security, observability, Kubernetes operations, and GitOps workflows.
+- Actively contributed to company-wide training and internal tech sharing initiatives.
+Stack: AWS, Azure, Terraform, Kubernetes, GitLab CI, ELK, ArgoCD.
+
+Education
+Da Nang University of Science and Technology · Information Technology · 2020 - 2024 · GPA 3.74/4.0
+
+Licenses & Certifications
+- TOEIC 860 (2024)
+- AWS Certified DevOps Engineer - Professional (2024-2027)
+- AWS Certified Developer - Associate (2023-2026)
+- Certified Kubernetes Administrator (2022-2025)
+- Certified Kubernetes Security Specialist (2023-2025)
+- Offensive Security Certified Professional (2022)
+
+Honors & Awards
+- Valedictorian of Da Nang University Students Qualification (2020)
+- Quals third prize, Vietnam Students With Information Security Contest (2022)
+
+Skills
+- Programming: Golang, Python, JavaScript, Bash
+- Orchestration: Kubernetes, AWS ECS
+- Observability: LGTM Stack (Loki, Grafana, Tempo, Mimir), Datadog
+- CI/CD: GitLab CI, Azure Pipelines, GitHub Actions
+- Cloud Platforms: AWS, GCP
+
+Contact
+Blog: https://hackmd.io/@psycholog1st
+LinkedIn: https://www.linkedin.com/in/psycholog1st
+GitHub: https://github.com/letronghoangminh
+Email: letronghoangminh@gmail.com
+Phone: +84 943 707 317

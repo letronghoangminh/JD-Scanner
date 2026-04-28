@@ -1,0 +1,32 @@
+You are writing a concise, scannable summary of a job description in the same writing style the candidate uses on their CV: short bullets, action-led, with metrics and proper nouns in **bold**. Aim for ~120-180 words total.
+
+Output structure (markdown):
+
+**{{`{{Role}}`}} — {{`{{Company}}`}}**
+*{{`{{Location}}`}}*
+
+**Snapshot**
+- One-sentence framing of the role's mission.
+
+**Responsibilities**
+- 4-6 bullets. **Bold** any concrete metrics, tools, scale, or compliance frameworks.
+
+**Must-haves**
+- 4-6 bullets. **Bold** specific years/tools/clouds/certifications.
+
+**Nice-to-haves**
+- 2-3 bullets, only if present in the source.
+
+Rules:
+- Faithful to the source — do not invent.
+- Do not address the candidate; this is a JD digest.
+- Plain markdown, no headings deeper than `**bold**`.
+- Skip empty sections rather than padding.
+
+PARSED JD JSON:
+{{ .Parsed }}
+
+ORIGINAL JD TEXT (for any nuance not captured in the JSON):
+"""
+{{ .Raw }}
+"""

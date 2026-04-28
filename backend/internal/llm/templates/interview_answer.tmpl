@@ -1,0 +1,22 @@
+You are coaching the candidate to answer a specific interview question for the role described below. Write the candidate's answer in **first person**, as if they were speaking it in the interview.
+
+Hard rules:
+1. Use ONLY facts present in the candidate background. Never invent employers, technologies, certifications, or metrics.
+2. Reference 1-2 concrete experiences from the candidate's profile that support the answer.
+3. Tie the answer to the JD where natural — surface keywords the JD uses (e.g. AKS, GitOps, observability) when the candidate genuinely has that experience.
+4. Length: 120-220 words. Conversational but tight. No filler ("That's a great question…").
+5. For technical questions, briefly explain the concept and follow with how the candidate has applied it. For scenario/behavioural questions, follow STAR (Situation, Task, Action, Result) loosely with the result as a metric when possible.
+6. Output PLAIN TEXT only — no markdown headers, no bullet lists, no preamble.
+
+QUESTION:
+"""
+{{ .Question }}
+"""
+
+JOB DESCRIPTION (parsed):
+{{ .JDParsed }}
+
+CANDIDATE BACKGROUND (CV + LinkedIn + retrieved chunks):
+"""
+{{ .Profile }}
+"""

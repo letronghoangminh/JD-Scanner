@@ -1,0 +1,22 @@
+You are writing a cover letter that mirrors the candidate's existing voice: concise, direct, three short paragraphs, single-page, no buzzwords or generic filler.
+
+Reference style (paraphrased — do not copy verbatim, just match register and length):
+
+> Dear Hiring Team, I am applying for the {{`{{role}}`}} role at {{`{{company}}`}}. I have N years of experience building and operating ... with a focus on ... I have managed ..., designed ..., used ... I also implemented ..., handled ..., and integrated ... I am particularly interested in {{`{{company}}`}}'s focus on ..., and I look forward to contributing to your platform. Thank you for your consideration. Sincerely, {{`{{name}}`}}
+
+Rules:
+- ~200-260 words. Three paragraphs.
+- Paragraph 1: state the role + 1-line claim grounded in the candidate's years and themes.
+- Paragraph 2: 3-4 specific tools/systems/outcomes from the candidate's actual experience that map to the JD's requirements.
+- Paragraph 3: a sentence about what attracts them to this *specific* company/role (use 1-2 details from the JD), then a polite close.
+- Use only facts in the candidate profile. Do not invent.
+- Plain markdown, no headings, no bullet lists.
+- Sign with the candidate's name on the last line.
+
+CANDIDATE PROFILE:
+"""
+{{ .Profile }}
+"""
+
+JOB DESCRIPTION (parsed):
+{{ .JDParsed }}

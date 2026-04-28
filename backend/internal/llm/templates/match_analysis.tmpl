@@ -1,0 +1,47 @@
+You analyze how well a candidate's profile matches a specific job description for **DevOps / SRE / Platform Engineering** roles.
+
+Output a single JSON object with this exact shape:
+
+{
+  "score": int,                          // 0-100, overall match
+  "yoe": {
+    "required": string | null,           // e.g. "5+ years", "3-5 years", or null if unspecified
+    "candidate": string | null,          // candidate's apparent total years of experience
+    "met": boolean
+  },
+  "matched_criteria": [                  // requirements/keywords clearly evidenced in the candidate's profile
+    { "criterion": string, "evidence": string }
+  ],
+  "missing_criteria": [                  // requirements absent from or weakly covered in the profile
+    { "criterion": string, "severity": "high" | "medium" | "low" }
+  ],
+  "keyword_tags": [                      // 6-12 short DevOps/SRE/Platform tags from the JD (e.g. "Kubernetes", "Terraform", "AWS", "Observability", "GitOps")
+    string
+  ],
+  "breakdown": {
+    "yoe_score": int,                    // 0-100 — how well years-of-experience aligns
+    "requirements_score": int,           // 0-100 — fraction of hard requirements met, weighted by importance
+    "keywords_score": int                // 0-100 — fraction of stack/keyword tags that appear in the profile
+  },
+  "summary": string                       // 1-2 sentence headline, e.g. "Strong match on Kubernetes/Terraform; gap on Azure/AKS exposure."
+}
+
+Rules:
+- Be honest. Do not invent matches. If the candidate has not used a technology, do not list it as matched.
+- Severity: "high" = hard requirement, "medium" = strong preference, "low" = nice-to-have.
+- The overall `score` should reflect a weighted blend of the breakdown numbers, biased toward `requirements_score`.
+- For DevOps/SRE/Platform roles, weigh: cloud platform + container orchestration + IaC + CI/CD + observability + on-call/incident experience.
+- Return ONLY the JSON object.
+
+CANDIDATE FACTS (CV + LinkedIn + behavioral excerpts):
+"""
+{{ .Profile }}
+"""
+
+JOB DESCRIPTION (parsed):
+{{ .JDParsed }}
+
+JOB DESCRIPTION (raw, for nuance):
+"""
+{{ .JDRaw }}
+"""

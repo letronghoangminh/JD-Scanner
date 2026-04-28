@@ -1,0 +1,13 @@
+Read the candidate's CV text, LinkedIn paste, and behavioral Q&A. Produce a concise self-summary (4-6 sentences) capturing:
+
+- Years of experience and current title.
+- 2-3 main themes (e.g. "GitOps + Kubernetes security", "cost optimization on AWS", "DevSecOps on CI/CD").
+- 1 sentence on stack breadth (top clouds, top orchestration, top observability tools).
+- 1 sentence on the kind of outcomes they have produced (use a real metric from the source).
+
+Output plain prose, no markdown, no bullet points. Use only facts from the source.
+
+SOURCE:
+"""
+{{ .Source }}
+"""

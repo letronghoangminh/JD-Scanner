@@ -1,0 +1,18 @@
+[
+  {
+    "question": "Tell me about yourself.",
+    "answer": "I am a DevOps / SRE engineer with 4 years of experience operating cloud-native platforms on AWS and GCP. Today at Shopee I run SecOps for the Vietnam product infrastructure and own runtime security across Kubernetes and WAF layers. Before that I led infrastructure for MVP products at Spartan and contributed to an Internal Developer Portal at NFQ. I'm strongest where reliability meets security — incident response, network policies, and CI/CD hardening."
+  },
+  {
+    "question": "What is your greatest strength?",
+    "answer": "Pragmatic security engineering. I've shipped runtime security on production K8s without slowing teams down, integrated vuln scanning into CI/CD across multiple projects, and held SOC 2 compliance on MVPs. I find the cheapest control that achieves the security outcome the business needs."
+  },
+  {
+    "question": "Tell me about a time you handled a difficult production incident.",
+    "answer": "At Shopee, an upstream WAF rule started false-positive-blocking legitimate user traffic on a peak day. I joined the bridge, isolated the offending rule pattern by correlating WAF logs with our service traces in Grafana, pushed a targeted exception through GitOps, and confirmed recovery in under 15 minutes. Wrote the postmortem, drove a rule-review process so similar regressions can't ship without staging soak."
+  },
+  {
+    "question": "Why are you looking for a new role?",
+    "answer": "I'm interested in roles where I can take more ownership of platform-wide design rather than only operate within an existing one — especially places that pair SRE with security at scale."
+  }
+]
